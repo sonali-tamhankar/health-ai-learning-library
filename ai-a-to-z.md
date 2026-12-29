@@ -9,7 +9,7 @@ AI: A-to-Z makes important artificial intelligence concepts accessible without r
 
 Created and presented by **Dr. Sonali Tamhankar**, the series uses short, approachable lessons to build practical AI literacy—one concept and one letter at a time.
 
-## 2027: Together
+## 2027: "Together" - Implementing AI in Healthcare
 
 *Shaping Responsible AI in Healthcare*
 
@@ -19,7 +19,7 @@ A scenario-based healthcare AI literacy series focused on implementation, with s
 
 [Planning a local cohort? Start with the Facilitators’ Page.](https://openhealthailibrary.org/ai-a-to-z/2027/facilitators/)
 
-## [2026: The Foundational Series](https://openhealthailibrary.org/ai-a-to-z/2026/ai-a-to-z-2026.md)
+## [2026: "Understand" - The Foundational Series](https://openhealthailibrary.org/ai-a-to-z/2026/ai-a-to-z-2026.md)
 
 Twenty-six concise lessons provide a shared foundation for understanding artificial intelligence. The series is designed for healthcare professionals, researchers, leaders, students, and curious members of the public.
 
