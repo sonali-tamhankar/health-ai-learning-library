@@ -19,7 +19,7 @@ A scenario-based healthcare AI literacy series focused on implementation, with s
 
 [Planning a local cohort? Start with the Facilitators’ Page.](https://openhealthailibrary.org/ai-a-to-z/2027/facilitators/)
 
-## 2026: The Foundational Series
+## [2026: The Foundational Series](https://openhealthailibrary.org/ai-a-to-z/2026/)
 
 Twenty-six concise lessons provide a shared foundation for understanding artificial intelligence. The series is designed for healthcare professionals, researchers, leaders, students, and curious members of the public.
 
