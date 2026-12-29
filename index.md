@@ -16,17 +16,15 @@ Invited experts sharing research, practice, and perspectives on artificial intel
 
 ### AI: A-to-Z
 
-#### 2026: The Foundational Series
-
-Twenty-six accessible concepts for building a shared foundation in artificial intelligence—without requiring code or mathematics.
-
 [More about the AI: A-to-Z series](/ai-a-to-z/)
 
 #### 2027: The Role-Aware Practical Series
 
 A healthcare-focused series exploring what AI concepts mean for clinical, operational, research and analytics, data and technology, and executive and governance roles.
 
-**Coming January 2027.**
+#### 2026: The Foundational Series
+
+Twenty-six accessible concepts for building a shared foundation in artificial intelligence—without requiring code or mathematics.
 
 ### Talks & Events
 
