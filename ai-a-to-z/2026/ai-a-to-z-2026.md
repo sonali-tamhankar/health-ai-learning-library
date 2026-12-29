@@ -1,3 +1,8 @@
+---
+title: "AI: A-to-Z 2026"
+permalink: /ai-a-to-z/2026/
+---
+
 Twenty-six concise lessons provide a shared foundation for understanding artificial intelligence. The series is designed for healthcare professionals, researchers, leaders, students, and curious members of the public.
 
 [Watch the complete 2026 AI: A-to-Z playlist on YouTube](https://www.youtube.com/playlist?list=PLlrtwawxw7_MQDM-hEhH0QSQoSIu1niRf)
