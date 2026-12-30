@@ -18,11 +18,11 @@ Invited experts sharing research, practice, and perspectives on artificial intel
 
 [More about the AI: A-to-Z series](/ai-a-to-z/)
 
-#### [2027: The Role-Aware Practical Series](/ai-a-to-z/2027/)
+#### [2027: "Together" - Implementing AI in Healthcare](/ai-a-to-z/2027/)
 
 A healthcare-focused series exploring what AI concepts mean for clinical, operational, research and analytics, data and technology, and executive and governance roles.
 
-#### [2026: The Foundational Series](/ai-a-to-z/2026/)
+#### [2026: "Understand" - The Foundational Series](/ai-a-to-z/2026/)
 
 Twenty-six accessible concepts for building a shared foundation in artificial intelligence—without requiring code or mathematics.
 
