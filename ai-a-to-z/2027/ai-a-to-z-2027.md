@@ -60,6 +60,9 @@ Each course page offers Participant Workbooks for all six lenses.
 
 Help us learn, too. If you plan to take a course, please consider completing our short, optional pre-course survey before exploring the learning materials. Your participation helps us understand and improve the impact of this curriculum.
 
+[Take the pre-course survey](/ai-a-to-z/2027/pre-course-survey/)
+
+
 ---
 
 ## Supporting Materials
