@@ -62,7 +62,7 @@ Choose the lens that best aligns with your interests and learning goals.
 | **Research** | Advance Knowledge |
 | **Patient** | Participate and Protect |
 
-Each course offers Participant Workbooks for all six lenses.
+Each course page above offers Participant Workbooks for all six lenses.
 
 ---
 
