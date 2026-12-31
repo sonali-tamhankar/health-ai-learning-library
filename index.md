@@ -24,7 +24,7 @@ Four learning depths. Six perspectives. Learn independently or together in local
 
 Invited experts sharing research, practice, and perspectives on artificial intelligence in healthcare.
 
-[Explore the AI Club archive](/ai-club/)
+**[Explore the AI Club archive](/ai-club/)**
 
 ### AI: A-to-Z
 
@@ -41,7 +41,7 @@ Twenty-six accessible concepts for building a shared foundation in artificial in
 
 An eclectic collection of presentations, panels, interviews, and events.
 
-[Explore Sonali's talks and events](/talks-events/)
+**[Explore Sonali's talks and events](/talks-events/)**
 
 ---
 
