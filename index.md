@@ -4,7 +4,7 @@ layout: home
 
 # Expert health AI knowledge, openly shared
 
-An open, searchable collection of health AI talks, transcripts, educational resources, and events—created and curated by Sonali Tamhankar.
+An open, searchable collection of health AI talks, transcripts, educational resources, and events - created and curated by Sonali Tamhankar.
 
 ## AI: A-to-Z 2027 | Together <img src="/assets/images/new-badge.png" alt="New" width="80" style="vertical-align:middle;">
 
