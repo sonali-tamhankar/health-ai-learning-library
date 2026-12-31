@@ -16,7 +16,7 @@ A free, scenario-based learning experience designed to empower healthcare profes
 
 Four learning depths. Six perspectives. Learn independently or together in locally facilitated cohorts.
 
-**[Explore Together](/ai-a-to-z/2027/)**
+**[Explore "Together"](/ai-a-to-z/2027/)**
 
 ## Explore the collections
 
@@ -28,11 +28,10 @@ Invited experts sharing research, practice, and perspectives on artificial intel
 
 ### AI: A-to-Z
 
-[More about the AI: A-to-Z series](/ai-a-to-z/)
 
 #### [2027: "Together" - Implementing AI in Healthcare](/ai-a-to-z/2027/)
 
-A healthcare-focused series exploring what AI concepts mean for clinical, operational, research and analytics, data and technology, and executive and governance roles.
+Our new, role-aware AI literacy series for healthcare, designed to help you actively shape responsible AI implementation.
 
 #### [2026: "Understand" - The Foundational Series](/ai-a-to-z/2026/)
 
