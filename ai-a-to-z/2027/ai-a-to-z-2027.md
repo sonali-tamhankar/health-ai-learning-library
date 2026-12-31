@@ -91,11 +91,12 @@ Choose a workbook that matches your course and lens.
 Use it to connect what you learn to a real AI use case 
 that matters to you.
 
-- [Essentials Workbooks](/ai-a-to-z/2027/essentials/#participant-workbooks)
-- [Foundations Workbooks](/ai-a-to-z/2027/foundations/#participant-workbooks)
-- [Intermediate Workbooks](/ai-a-to-z/2027/intermediate/#participant-workbooks)
-- [Complete Workbooks](/ai-a-to-z/2027/complete/#participant-workbooks)
+- **Essentials Workbooks:** [Clinical](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-clinical.pdf) | [Operational](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-operational.pdf) | [Technology](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-technology.pdf) | [Governance](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-governance.pdf) | [Research](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-research.pdf) | [Patient](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-patient.pdf)
+- **Foundations Workbooks:** Coming soon!
+- **Intermediate Workbooks:** Coming soon!
+- **Complete Workbooks:** Coming soon!
 
+  
 ### Pre- and post-course surveys
 
 We provide suggested surveys as a starting point for assessing 
