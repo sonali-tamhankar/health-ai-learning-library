@@ -107,37 +107,6 @@ While primarily designed for facilitators, they are also useful for individual l
 | **Course Guides** | Facilitators and learners interested in multiple lenses | Prepare for sessions, explore different perspectives, and enrich discussions |
 
 ---
-
-## Your learning materials
-
-### Facilitator's Guide
-
-Planning an AI literacy initiative for your team or organization? 
-Start here to explore our educational approach, course options, 
-learning objectives, and recommendations for locally facilitated cohorts.
-
-**[Explore the Facilitator's Guide](/ai-a-to-z/2027/facilitators/)**
-
-### Course Guides
-
-Explore the topics, structure, and learning goals for your chosen course.
-
-- [Essentials](/ai-a-to-z/2027/essentials/#course-guide)
-- [Foundations](/ai-a-to-z/2027/foundations/#course-guide)
-- [Intermediate](/ai-a-to-z/2027/intermediate/#course-guide)
-- [Complete](/ai-a-to-z/2027/complete/#course-guide)
-
-### Participant Workbooks
-
-Choose a workbook that matches your course and lens. 
-Use it to connect what you learn to a real AI use case 
-that matters to you.
-
-- **Essentials Workbooks:** [Clinical](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-clinical.pdf) &#124; [Operational](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-operational.pdf) &#124; [Technology](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-technology.pdf) &#124; [Governance](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-governance.pdf) &#124; [Research](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-research.pdf) &#124; [Patient](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-patient.pdf)
-- **Foundations Workbooks:** Coming soon!
-- **Intermediate Workbooks:** Coming soon!
-- **Complete Workbooks:** Coming soon!
-
   
 ### Pre- and post-course surveys
 
