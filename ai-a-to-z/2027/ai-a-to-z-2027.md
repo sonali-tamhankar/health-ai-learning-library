@@ -133,7 +133,7 @@ in artificial intelligence, without requiring code or mathematics.
 
 Your insights and suggestions help us improve this learning resource for the healthcare community.
 
-[Share your feedback](/feedback/)
+[Share your feedback](/ai-a-to-z/2027/feedback/)
 
 ## Watch the announcement
 
