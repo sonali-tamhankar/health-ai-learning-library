@@ -21,14 +21,6 @@ A free, scenario-based, role-aware learning experience designed to empower healt
 
 **Four learning depths. Six lenses. One shared vision.**
 
----
-
-## Start your journey
-
-| I want to learn | I want to facilitate |
-| :---: | :---: |
-| Independent or individual learners | A team, cohort, or organizational initiative |
-| **[Choose your course](#choose-your-learning-depth)** | **[Explore the Facilitator's Guide](/ai-a-to-z/2027/facilitators/)** |
 
 ---
 
