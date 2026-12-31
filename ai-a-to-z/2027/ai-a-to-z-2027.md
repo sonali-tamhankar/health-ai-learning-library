@@ -139,17 +139,6 @@ in artificial intelligence, without requiring code or mathematics.
 
 *Series announcement: 2 minutes 10 seconds. The course introduction will be released separately on January 1.*
 
-## Choose your learning depth
-
-- **[Essentials](https://openhealthailibrary.org/ai-a-to-z/2027/essentials/):** 3 topics, A, B, and U.
-- **[Foundations](https://openhealthailibrary.org/ai-a-to-z/2027/foundations/):** 6 topics, adding E, L, and V.
-- **[Intermediate](https://openhealthailibrary.org/ai-a-to-z/2027/intermediate/):** 12 topics, adding D, F, H, N, P, and Y.
-- **[Complete](https://openhealthailibrary.org/ai-a-to-z/2027/complete/):** all 26 topics.
-
-Each longer option includes the topics from the shorter options.
-
-**Six lenses:** Clinical, Operational, Technology, Governance, Patient, and Research. Cohorts can explore one lens or bring different roles and perspectives together.
-
 <span id="release-schedule"></span>
 
 ## Planned release schedule: 2027
