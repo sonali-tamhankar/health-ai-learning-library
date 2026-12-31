@@ -56,6 +56,10 @@ Each course page offers Participant Workbooks for all six lenses.
 
 ---
 
+### Before You Begin Learning
+
+Help us learn, too. If you plan to take a course, please consider completing our short, optional pre-course survey before exploring the learning materials. Your participation helps us understand and improve the impact of this curriculum.
+
 ## Supporting Materials
 
 ### Participant Workbooks
@@ -105,11 +109,20 @@ While primarily designed for facilitators, they are also useful for individual l
 | **Course Guides** | Facilitators and learners interested in multiple lenses | Prepare for sessions, explore different perspectives, and enrich discussions |
 
 ---
-  
-### Pre- and post-course surveys
+### Surveys 
 
-We provide suggested surveys as a starting point for assessing 
-learning and informing future AI literacy efforts.
+Measuring AI literacy and readiness in ways that reflect effective AI use in a rapidly evolving field is challenging. We have made an effort to design short, practical pre- and post-course surveys, available on the AI: A-to-Z curriculum page. We welcome suggestions for better measures.
+
+You may adapt these surveys or design your own for local evaluation. Alternatively, learners may complete the website surveys, contributing voluntarily to a collective evaluation that may inform future curriculum improvements and publications.
+
+If using the website surveys:
+Independent learners may participate with the cohort code XXXXXX.
+Facilitators should create a unique six-character cohort code using letters and digits (e.g., K7M4X2) and share it with their participants.
+Learners should use the same email address and cohort code for both surveys.
+Facilitators with at least 10 matched pre- and post-course responses may request an aggregate summary through the feedback form, subject to confidentiality safeguards.
+
+Allocate time for both surveys. Participants should complete the pre-course survey before exploring any learning materials, including their workbooks, and the post-course survey after completing all learning activities. Consider reserving time during your final session to encourage post-course responses. Your feedback on both the curriculum and our approach to measuring its impact is always welcome.
+
 
 [Explore the surveys](/ai-a-to-z/2027/facilitators/#pre-and-post-course-surveys)
 
