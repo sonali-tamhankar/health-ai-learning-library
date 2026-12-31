@@ -54,7 +54,7 @@ The lenses represent perspectives, not job categories.
 Choose the lens that best aligns with your interests and learning goals.
 
 | Lens | Focus |
-| --- | --- |
+| :---: | :---: |
 | **Clinical** | Protect Care |
 | **Operational** | Enable Flow |
 | **Technology** | Build Safely |
