@@ -35,7 +35,7 @@ Choose the course that fits your learning goals and available time.
 | **[Intermediate](/ai-a-to-z/2027/intermediate/)** | 12 | **Examine:** Examine how data, human oversight, and resource choices support meaningful outcomes through AI. |
 | **[Complete](/ai-a-to-z/2027/complete/)** | 26 | **Build:** Prepare to contribute to organizational AI governance, implementation, and oversight. |
 
-Each course builds on the previous one.
+Each course builds on the previous one. Essentials offers the simplest entry point, with the flexibility to continue your learning journey through the longer courses whenever you are ready.
 
 ---
 
@@ -55,6 +55,56 @@ While Participant Workbooks are lens-specific, the Course Guides bring together 
 | **Patient** | Participate and Protect | Patients, family members, caregivers, patient advocates, patient and family advisory council members |
 
 Each course page offers Participant Workbooks for all six lenses.
+
+---
+
+## Supporting Materials
+
+### Participant Workbooks
+
+**Learning independently? Start here.**
+
+Choose a workbook that matches your course and lens, and use it alongside the course videos. Each workbook includes reflection exercises, lens-specific scenarios and discussion questions, and space to capture personal insights and connect your learning to an AI use case that matters to you.
+
+Use the other resources to supplement your learning as needed.
+
+- **Essentials Workbooks:** [Clinical](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-clinical.pdf) &#124; [Operational](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-operational.pdf) &#124; [Technology](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-technology.pdf) &#124; [Governance](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-governance.pdf) &#124; [Research](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-research.pdf) &#124; [Patient](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-patient.pdf)
+- **Foundations Workbooks:** Coming soon!
+- **Intermediate Workbooks:** Coming soon!
+- **Complete Workbooks:** Coming soon!
+
+### Facilitator’s Guide
+
+**Learning together as a team, cohort, or organization? Start here.**
+
+There is one overarching Facilitator’s Guide for all four courses and six lenses. It provides guidance on securing organizational support, forming cohorts, choosing a course, planning and facilitating sessions, and assessing the impact of your learning initiative.
+
+[Explore the Facilitator’s Guide](/ai-a-to-z/2027/facilitators/)
+
+Once you have selected your course:
+
+1. Use the corresponding Course Guide to prepare for your sessions.
+2. Share the appropriate Participant Workbooks with your cohort.
+3. Use the course videos to introduce each topic, pausing at the discussion prompt to engage participants in collaborative learning.
+
+### Course Guides
+
+Course Guides are topic-by-topic companions to the course videos. They bring together discussion questions across all six lenses, additional context, facilitation guidance, and references.
+
+While primarily designed for facilitators, they are also useful for individual learners interested in exploring multiple perspectives.
+
+- **Essentials Course Guide:** Coming soon!
+- **Foundations Course Guide:** Coming soon!
+- **Intermediate Course Guide:** Coming soon!
+- **Complete Course Guide:** Coming soon!
+
+### Resources at a glance
+
+| Resource | Who is it for? | Purpose |
+| :--- | :--- | :--- |
+| **Participant Workbooks** | All learners | Reflect, connect, discuss, and apply learning to your own context |
+| **Facilitator’s Guide** | Facilitators and organizational sponsors | Plan and organize a learning initiative |
+| **Course Guides** | Facilitators and learners interested in multiple lenses | Prepare for sessions, explore different perspectives, and enrich discussions |
 
 ---
 
