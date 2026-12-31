@@ -129,6 +129,12 @@ in artificial intelligence, without requiring code or mathematics.
 
 **Let's maximize benefit and minimize harm, Together.**
 
+## Help Us Shape A-to-Z
+
+Your insights and suggestions help us improve this learning resource for the healthcare community.
+
+[Share your feedback](/feedback/)
+
 ## Watch the announcement
 
 <a href="https://youtube.com/shorts/NKjXGmtKY58?feature=share" aria-label="Watch the Together announcement on YouTube" style="display:block;max-width:360px;margin:1rem auto;">
