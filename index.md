@@ -6,6 +6,18 @@ layout: home
 
 An open, searchable collection of health AI talks, transcripts, educational resources, and events—created and curated by Sonali Tamhankar.
 
+## AI: A-to-Z 2027 | Together <img src="/assets/images/new-badge.png" alt="New" width="80" style="vertical-align:middle;">
+
+### Shaping Responsible AI in Healthcare
+
+**Building healthcare AI literacy with healthcare professionals, not delivering it at them.**
+
+A free, scenario-based learning experience designed to empower healthcare professionals and patients to help shape the future of healthcare AI.
+
+Four learning depths. Six perspectives. Learn independently or together in locally facilitated cohorts.
+
+**[Explore Together](/ai-a-to-z/2027/)**
+
 ## Explore the collections
 
 ### Fred Hutch AI Club
