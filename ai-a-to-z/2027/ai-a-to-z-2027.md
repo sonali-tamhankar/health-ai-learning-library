@@ -11,6 +11,124 @@ description: "Shaping Responsible AI in Healthcare: the Together announcement an
 
 Together is a scenario-based healthcare AI literacy series focused on implementation. Practical guidance and role-aware discussion questions help participants connect AI to their organization's data, challenges, and workflows.
 
+# AI: A-to-Z 2027 | Together
+
+## Shaping Responsible AI in Healthcare
+
+**Building healthcare AI literacy with healthcare professionals, not delivering it at them.**
+
+A free, scenario-based, role-aware learning experience designed to empower healthcare professionals and patients to help shape the future of healthcare AI.
+
+**Four learning depths. Six lenses. One shared vision.**
+
+---
+
+## Start your journey
+
+| I want to learn | I want to facilitate |
+| --- | --- |
+| Independently or with a group | A team, cohort, or organizational initiative |
+| **[Choose your course](#choose-your-learning-depth)** | **[Explore the Facilitator's Guide](/ai-a-to-z/2027/facilitators/)** |
+
+---
+
+## Choose your learning depth
+
+Choose the course that fits your learning goals and available time.
+
+| Course | Topics | Learning goal |
+| --- | :---: | --- |
+| **[Essentials](/ai-a-to-z/2027/essentials/)** | 3 | **See:** Notice benefits and risks; begin thinking about responsibility, boundaries, and reliance. |
+| **[Foundations](/ai-a-to-z/2027/foundations/)** | 6 | **Connect:** Connect AI to your setting through evidence, local validation, and lifecycle awareness. |
+| **[Intermediate](/ai-a-to-z/2027/intermediate/)** | 12 | **Examine:** Examine how data, human oversight, and resource choices support meaningful outcomes through AI. |
+| **[Complete](/ai-a-to-z/2027/complete/)** | 26 | **Build:** Prepare to contribute to organizational AI governance, implementation, and oversight. |
+
+Each course builds on the previous one.
+
+---
+
+## Choose your lens
+
+Explore AI from a perspective that is meaningful to you. 
+The lenses represent perspectives, not job categories. 
+Choose the lens that best aligns with your interests and learning goals.
+
+| Lens | Focus |
+| --- | --- |
+| **Clinical** | Protect Care |
+| **Operational** | Enable Flow |
+| **Technology** | Build Safely |
+| **Governance** | Steer Responsibly |
+| **Research** | Advance Knowledge |
+| **Patient** | Participate and Protect |
+
+Each course offers Participant Workbooks for all six lenses.
+
+---
+
+## Your learning materials
+
+### Facilitator's Guide
+
+Planning an AI literacy initiative for your team or organization? 
+Start here to explore our educational approach, course options, 
+learning objectives, and recommendations for locally facilitated cohorts.
+
+**[Explore the Facilitator's Guide](/ai-a-to-z/2027/facilitators/)**
+
+### Course Guides
+
+Explore the topics, structure, and learning goals for your chosen course.
+
+- [Essentials](/ai-a-to-z/2027/essentials/#course-guide)
+- [Foundations](/ai-a-to-z/2027/foundations/#course-guide)
+- [Intermediate](/ai-a-to-z/2027/intermediate/#course-guide)
+- [Complete](/ai-a-to-z/2027/complete/#course-guide)
+
+### Participant Workbooks
+
+Choose a workbook that matches your course and lens. 
+Use it to connect what you learn to a real AI use case 
+that matters to you.
+
+- [Essentials Workbooks](/ai-a-to-z/2027/essentials/#participant-workbooks)
+- [Foundations Workbooks](/ai-a-to-z/2027/foundations/#participant-workbooks)
+- [Intermediate Workbooks](/ai-a-to-z/2027/intermediate/#participant-workbooks)
+- [Complete Workbooks](/ai-a-to-z/2027/complete/#participant-workbooks)
+
+### Pre- and post-course surveys
+
+We provide suggested surveys as a starting point for assessing 
+learning and informing future AI literacy efforts.
+
+[Explore the surveys](/ai-a-to-z/2027/facilitators/#pre-and-post-course-surveys)
+
+---
+
+## How you will learn
+
+Each topic takes you through four elements:
+
+- **Scenario:** Put yourself in the middle of a real-world AI use case.
+- **Concepts:** Develop your understanding of important AI principles.
+- **Guidance:** Explore research, evidence, and recommendations.
+- **Discussion:** Apply what you learn through your chosen lens.
+
+Videos, discussion prompts, and supporting references 
+are accessible through your selected course page.
+
+---
+
+## New to AI?
+
+Our [2026 series, Understand](/ai-a-to-z/2026/), 
+offers 26 accessible concepts for building a shared foundation 
+in artificial intelligence, without requiring code or mathematics.
+
+---
+
+**Let's maximize benefit and minimize harm, Together.**
+
 ## Watch the announcement
 
 <a href="https://youtube.com/shorts/NKjXGmtKY58?feature=share" aria-label="Watch the Together announcement on YouTube" style="display:block;max-width:360px;margin:1rem auto;">
