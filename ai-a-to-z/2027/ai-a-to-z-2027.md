@@ -91,7 +91,7 @@ Choose a workbook that matches your course and lens.
 Use it to connect what you learn to a real AI use case 
 that matters to you.
 
-- **Essentials Workbooks:** [Clinical](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-clinical.pdf) | [Operational](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-operational.pdf) | [Technology](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-technology.pdf) | [Governance](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-governance.pdf) | [Research](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-research.pdf) | [Patient](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-patient.pdf)
+- **Essentials Workbooks:** [Clinical](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-clinical.pdf) &#124; [Operational](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-operational.pdf) &#124; [Technology](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-technology.pdf) &#124; [Governance](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-governance.pdf) &#124; [Research](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-research.pdf) &#124; [Patient](/ai-a-to-z/2027/assets/workbooks/workbook-essentials-patient.pdf)
 - **Foundations Workbooks:** Coming soon!
 - **Intermediate Workbooks:** Coming soon!
 - **Complete Workbooks:** Coming soon!
