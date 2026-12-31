@@ -1,6 +1,6 @@
 ---
 title: Feedback
-permalink: /feedback/
+permalink: /ai-a-to-z/2027/feedback/
 ---
 
 # Help Us Shape A-to-Z
