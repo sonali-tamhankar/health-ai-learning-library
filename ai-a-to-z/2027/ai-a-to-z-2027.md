@@ -11,8 +11,6 @@ description: "Shaping Responsible AI in Healthcare: the Together announcement an
 
 Together is a scenario-based healthcare AI literacy series focused on implementation. Practical guidance and role-aware discussion questions help participants connect AI to their organization's data, challenges, and workflows.
 
-# AI: A-to-Z 2027 | Together
-
 ## Shaping Responsible AI in Healthcare
 
 **Building healthcare AI literacy with healthcare professionals, not delivering it at them.**
