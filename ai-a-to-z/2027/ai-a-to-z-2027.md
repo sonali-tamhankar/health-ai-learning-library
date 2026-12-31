@@ -49,20 +49,20 @@ Each course builds on the previous one.
 
 ## Choose your lens
 
-Explore AI from a perspective that is meaningful to you. 
-The lenses represent perspectives, not job categories. 
-Choose the lens that best aligns with your interests and learning goals.
+Explore AI through a perspective that aligns with your interests and learning goals. The suggested roles are illustrative; you may find more than one lens relevant to your experience.
 
-| Lens | Focus |
-| :---: | :---: |
-| **Clinical** | Protect Care |
-| **Operational** | Enable Flow |
-| **Technology** | Build Safely |
-| **Governance** | Steer Responsibly |
-| **Research** | Advance Knowledge |
-| **Patient** | Participate and Protect |
+While Participant Workbooks are lens-specific, the Course Guides bring together discussion questions across all six lenses for facilitators, multidisciplinary cohorts, and individuals interested in exploring multiple perspectives.
 
-Each course page above offers Participant Workbooks for all six lenses.
+| Lens | Focus | Example Roles |
+| :--- | :--- | :--- |
+| **Clinical** | Protect Care | Physicians, nurses, advanced practice providers, pharmacists, therapists, clinical support staff |
+| **Operational** | Enable Flow | Service line managers, program managers, practice managers, care coordinators, patient access specialists |
+| **Technology** | Build Safely | Data scientists, data analysts, software engineers, IT professionals, clinical informaticists, product managers |
+| **Governance** | Steer Responsibly | Executives, board members, quality and safety professionals, compliance officers, risk managers, AI governance committee members |
+| **Research** | Advance Knowledge | Laboratory scientists, clinical investigators, research coordinators, biostatisticians, computational researchers, research trainees |
+| **Patient** | Participate and Protect | Patients, family members, caregivers, patient advocates, patient and family advisory council members |
+
+Each course page offers Participant Workbooks for all six lenses.
 
 ---
 
