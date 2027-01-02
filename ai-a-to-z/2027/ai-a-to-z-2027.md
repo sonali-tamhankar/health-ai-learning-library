@@ -86,7 +86,7 @@ Use the other resources to supplement your learning as needed.
 
 There is one overarching Facilitator’s Guide for all four courses and six lenses. It provides guidance on securing organizational support, forming cohorts, choosing a course, planning and facilitating sessions, and assessing the impact of your learning initiative.
 
-[Explore the Facilitator’s Guide](/ai-a-to-z/2027/facilitators/)
+[Explore the Facilitator’s Guide](/ai-a-to-z/2027/facilitators/facilitators-guide.pdf)
 
 Once you have selected your course:
 
